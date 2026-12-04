@@ -1,0 +1,6 @@
+projectKey=com.example:mindcircuitbatch13
+serverUrl=http://54.160.213.89:9000
+serverVersion=26.12.0.136340
+dashboardUrl=http://54.160.213.89:9000/dashboard?id=com.example%3Amindcircuitbatch13
+ceTaskId=0d51f99a-87b0-4f04-8d3c-08ec55a4574d
+ceTaskUrl=http://54.160.213.89:9000/api/ce/task?id=0d51f99a-87b0-4f04-8d3c-08ec55a4574d
